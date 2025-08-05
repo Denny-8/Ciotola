@@ -1,0 +1,2 @@
+0 Ciotola Vuota
+1 Ciotola Piena
